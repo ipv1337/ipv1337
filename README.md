@@ -44,9 +44,9 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `Swift` | Vitruvian Software Monorepo |
+| [**VitruvianSoftware/vitruvian-orchestrator-claude**](https://github.com/VitruvianSoftware/vitruvian-orchestrator-claude) | `—` | Claude Code plugin: a lead agent plans the work, specialist agents do it, and a live panel shows the plan, the board and the spend |
+| [**VitruvianSoftware/vitruvian-roborock-mcp**](https://github.com/VitruvianSoftware/vitruvian-roborock-mcp) | `Rust` | Roborock vacuum integration, local daemon, FastMCP server, and plugins for Claude Code and Antigravity |
 | [**VitruvianSoftware/vitruvian-remote**](https://github.com/VitruvianSoftware/vitruvian-remote) | `Kotlin` | Vitruvian Remote: an Android remote control and observability console for a Mac |
-| [**VitruvianSoftware/vitruvian-speaker**](https://github.com/VitruvianSoftware/vitruvian-speaker) | `Swift` | Vitruvian Speaker: a macOS menu bar app that reads agent replies and messages aloud on Google Home speakers, this Mac or your phone |
-| [**VitruvianSoftware/vitruvian-atrium**](https://github.com/VitruvianSoftware/vitruvian-atrium) | `Swift` | Vitruvian Atrium: a macOS menu bar utility hub. GPL-3.0 fork of vorssaint-utils, not an official Vorssaint build |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
