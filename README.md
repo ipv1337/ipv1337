@@ -43,10 +43,10 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 |---------|----------|-------------|
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
+| [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
-| [**VitruvianSoftware/vitruvian-remote**](https://github.com/VitruvianSoftware/vitruvian-remote) | `Kotlin` | Vitruvian Remote: an Android remote control and observability console for a Mac |
-| [**VitruvianSoftware/vitruvian-courier**](https://github.com/VitruvianSoftware/vitruvian-courier) | `Swift` | Vitruvian Courier: every chat app in one inbox, as a native macOS app |
-| [**VitruvianSoftware/vitruvian-speaker**](https://github.com/VitruvianSoftware/vitruvian-speaker) | `Swift` | Vitruvian Speaker: a macOS menu bar app that reads agent replies and messages aloud on Google Home speakers, this Mac or your phone |
+| [**VitruvianSoftware/vitruvian-roborock-mcp**](https://github.com/VitruvianSoftware/vitruvian-roborock-mcp) | `Rust` | Roborock vacuum integration, local daemon, FastMCP server, and plugins for Claude Code and Antigravity |
+| [**VitruvianSoftware/oauth-user-inspector**](https://github.com/VitruvianSoftware/oauth-user-inspector) | `Rust` | OAuth User Inspector — one-way mirror of vitruvian-core/oauth-user-inspector (source of truth) |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
