@@ -42,11 +42,11 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | Project | Language | Description |
 |---------|----------|-------------|
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
-| [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
+| [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
-| [**VitruvianSoftware/vitruvian-roborock-mcp**](https://github.com/VitruvianSoftware/vitruvian-roborock-mcp) | `Rust` | Roborock vacuum integration, local daemon, FastMCP server, and plugins for Claude Code and Antigravity |
-| [**VitruvianSoftware/oauth-user-inspector**](https://github.com/VitruvianSoftware/oauth-user-inspector) | `Rust` | OAuth User Inspector — one-way mirror of vitruvian-core/oauth-user-inspector (source of truth) |
+| [**VitruvianSoftware/vitruvian-atrium**](https://github.com/VitruvianSoftware/vitruvian-atrium) | `Swift` | Vitruvian Atrium: a macOS menu bar utility hub. GPL-3.0 fork of vorssaint-utils, not an official Vorssaint build |
+| [**VitruvianSoftware/vitruvian-slack-mcp**](https://github.com/VitruvianSoftware/vitruvian-slack-mcp) | `Rust` | Production-ready Slack MCP Server with dual-token capabilities for deep workspace orchestration and user context preservation. |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
