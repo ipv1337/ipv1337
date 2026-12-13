@@ -45,8 +45,8 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
-| [**VitruvianSoftware/vitruvian-atrium**](https://github.com/VitruvianSoftware/vitruvian-atrium) | `Swift` | Vitruvian Atrium: a macOS menu bar utility hub. GPL-3.0 fork of vorssaint-utils, not an official Vorssaint build |
-| [**VitruvianSoftware/vitruvian-courier**](https://github.com/VitruvianSoftware/vitruvian-courier) | `Swift` | Vitruvian Courier: every chat app in one inbox, as a native macOS app |
+| [**VitruvianSoftware/pulumi_ts-example-foundation**](https://github.com/VitruvianSoftware/pulumi_ts-example-foundation) | `TypeScript` | Pulumi TypeScript implementation of the Google Cloud Enterprise Foundations Blueprint — production-ready, modular, with full parity to the upstream Terraform reference. |
+| [**VitruvianSoftware/vitruvian-slack-mcp**](https://github.com/VitruvianSoftware/vitruvian-slack-mcp) | `Rust` | Production-ready Slack MCP Server with dual-token capabilities for deep workspace orchestration and user context preservation. |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
