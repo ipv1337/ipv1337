@@ -42,11 +42,11 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | Project | Language | Description |
 |---------|----------|-------------|
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
-| [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
+| [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
-| [**VitruvianSoftware/pulumi_ts-example-foundation**](https://github.com/VitruvianSoftware/pulumi_ts-example-foundation) | `TypeScript` | Pulumi TypeScript implementation of the Google Cloud Enterprise Foundations Blueprint — production-ready, modular, with full parity to the upstream Terraform reference. |
-| [**VitruvianSoftware/vitruvian-slack-mcp**](https://github.com/VitruvianSoftware/vitruvian-slack-mcp) | `Rust` | Production-ready Slack MCP Server with dual-token capabilities for deep workspace orchestration and user context preservation. |
+| [**VitruvianSoftware/vitruvian-pagerduty-mcp**](https://github.com/VitruvianSoftware/vitruvian-pagerduty-mcp) | `Rust` | Triage and resolve PagerDuty incidents with an AI agent: runbooks, a CLI (pdctl), an MCP server and a dashboard over PagerDuty's official MCP server |
+| [**VitruvianSoftware/pulumi_go-example-foundation**](https://github.com/VitruvianSoftware/pulumi_go-example-foundation) | `Go` | Pulumi Golang implementation of the Google Cloud Enterprise Foundations Blueprint — production-ready, modular, with full parity to the upstream Terraform reference. |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
