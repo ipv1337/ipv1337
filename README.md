@@ -42,11 +42,11 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | Project | Language | Description |
 |---------|----------|-------------|
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
-| [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
+| [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
 | [**VitruvianSoftware/vitruvian-speaker**](https://github.com/VitruvianSoftware/vitruvian-speaker) | `Swift` | Vitruvian Speaker: a macOS menu bar app that reads agent replies and messages aloud on Google Home speakers, this Mac or your phone |
-| [**VitruvianSoftware/vitruvian-pagerduty-mcp**](https://github.com/VitruvianSoftware/vitruvian-pagerduty-mcp) | `Rust` | Triage and resolve PagerDuty incidents with an AI agent: runbooks, a CLI (pdctl), an MCP server and a dashboard over PagerDuty's official MCP server |
+| [**VitruvianSoftware/vitruvian-roborock-mcp**](https://github.com/VitruvianSoftware/vitruvian-roborock-mcp) | `Rust` | Roborock vacuum integration, local daemon, FastMCP server, and plugins for Claude Code and Antigravity |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
