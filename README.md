@@ -42,11 +42,11 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | Project | Language | Description |
 |---------|----------|-------------|
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
-| [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
+| [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
-| [**VitruvianSoftware/vitruvian-speaker**](https://github.com/VitruvianSoftware/vitruvian-speaker) | `Swift` | Vitruvian Speaker: a macOS menu bar app that reads agent replies and messages aloud on Google Home speakers, this Mac or your phone |
-| [**VitruvianSoftware/vitruvian-roborock-mcp**](https://github.com/VitruvianSoftware/vitruvian-roborock-mcp) | `Rust` | Roborock vacuum integration, local daemon, FastMCP server, and plugins for Claude Code and Antigravity |
+| [**VitruvianSoftware/vitruvian-tesla-mcp**](https://github.com/VitruvianSoftware/vitruvian-tesla-mcp) | `Go` | Check on and control a Tesla through Tesla's signed Fleet API from one Go binary (teslactl) and MCP server |
+| [**VitruvianSoftware/vitruvian-remote**](https://github.com/VitruvianSoftware/vitruvian-remote) | `Kotlin` | Vitruvian Remote: an Android remote control and observability console for a Mac |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
