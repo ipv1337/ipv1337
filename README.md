@@ -45,8 +45,8 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
-| [**VitruvianSoftware/vitruvian-tesla-mcp**](https://github.com/VitruvianSoftware/vitruvian-tesla-mcp) | `Go` | Check on and control a Tesla through Tesla's signed Fleet API from one Go binary (teslactl) and MCP server |
-| [**VitruvianSoftware/vitruvian-remote**](https://github.com/VitruvianSoftware/vitruvian-remote) | `Kotlin` | Vitruvian Remote: an Android remote control and observability console for a Mac |
+| [**VitruvianSoftware/vitruvian-courier**](https://github.com/VitruvianSoftware/vitruvian-courier) | `Swift` | Vitruvian Courier: every chat app in one inbox, as a native macOS app |
+| [**VitruvianSoftware/vitruvian-atrium**](https://github.com/VitruvianSoftware/vitruvian-atrium) | `Swift` | Vitruvian Atrium: a macOS menu bar utility hub. GPL-3.0 fork of vorssaint-utils, not an official Vorssaint build |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
