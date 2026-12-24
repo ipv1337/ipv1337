@@ -44,9 +44,9 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
+| [**VitruvianSoftware/vitruvian-atrium**](https://github.com/VitruvianSoftware/vitruvian-atrium) | `Swift` | Vitruvian Atrium: a macOS menu bar utility hub. GPL-3.0 fork of vorssaint-utils, not an official Vorssaint build |
 | [**VitruvianSoftware/pulumi_go-example-foundation**](https://github.com/VitruvianSoftware/pulumi_go-example-foundation) | `Go` | Pulumi Golang implementation of the Google Cloud Enterprise Foundations Blueprint — production-ready, modular, with full parity to the upstream Terraform reference. |
 | [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
-| [**VitruvianSoftware/vitruvian-speaker**](https://github.com/VitruvianSoftware/vitruvian-speaker) | `Swift` | Vitruvian Speaker: a macOS menu bar app that reads agent replies and messages aloud on Google Home speakers, this Mac or your phone |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
