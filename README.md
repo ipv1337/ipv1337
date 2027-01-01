@@ -44,9 +44,9 @@ I'm a **Head of Platform Engineering & Agents** focused on cloud architecture, i
 | [**VitruvianSoftware/vitruvian-code**](https://github.com/VitruvianSoftware/vitruvian-code) | `Swift` | Vitruvian Code: a macOS menu bar app and Telegram bot that connects your messages to local AI coding tools. |
 | [**VitruvianSoftware/vitruvian-core**](https://github.com/VitruvianSoftware/vitruvian-core) | `JavaScript` | Vitruvian Software Monorepo |
 | [**VitruvianSoftware/vitruvian-devx**](https://github.com/VitruvianSoftware/vitruvian-devx) | `Go` | Supercharged local dev environment |
-| [**VitruvianSoftware/pulumi_go-example-foundation**](https://github.com/VitruvianSoftware/pulumi_go-example-foundation) | `Go` | Pulumi Golang implementation of the Google Cloud Enterprise Foundations Blueprint — production-ready, modular, with full parity to the upstream Terraform reference. |
-| [**VitruvianSoftware/pulumi-library**](https://github.com/VitruvianSoftware/pulumi-library) | `Go` | Reusable Pulumi ComponentResource building blocks for Google Cloud Platform — Go and TypeScript packages for enterprise infrastructure |
-| [**VitruvianSoftware/vitruvian-wand**](https://github.com/VitruvianSoftware/vitruvian-wand) | `Rust` | Vitruvian Wand: a Google Daydream controller as an air mouse for macOS, Linux, Android and Android TV |
+| [**VitruvianSoftware/vitruvian-courier**](https://github.com/VitruvianSoftware/vitruvian-courier) | `Swift` | Vitruvian Courier: every chat app in one inbox, as a native macOS app |
+| [**VitruvianSoftware/vitruvian-orchestrator-antigravity**](https://github.com/VitruvianSoftware/vitruvian-orchestrator-antigravity) | `JavaScript` | Antigravity plugin: a lead agent plans the work, specialist agents do it, and a live panel shows the plan, the board and the spend |
+| [**VitruvianSoftware/vitruvian-orchestrator-opencode**](https://github.com/VitruvianSoftware/vitruvian-orchestrator-opencode) | `JavaScript` | OpenCode plugin: a lead agent plans the work, specialist agents do it, and a live sidebar shows the plan, the board and the spend |
 <!-- VITRUVIAN-REPOS:END -->
 
 ### ✨ Notable Open Source Contributions
